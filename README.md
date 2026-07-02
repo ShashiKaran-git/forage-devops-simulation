@@ -1,6 +1,6 @@
 # DevOps Job Simulation – Forage
 
-This repository contains my work completed as part of a DevOps Virtual Experience Program on Forage.
+This repository contains my work completed as part of a devOps Virtual Experience Program on Forage.
 
 ## Overview
 The simulation provided practical exposure to DevOps concepts and industry workflows, including:
@@ -9,7 +9,7 @@ The simulation provided practical exposure to DevOps concepts and industry workf
 - CI/CD concepts and automation
 - Containerization and deployment practices
 - Monitoring and reliability principles
-- Problem-solving in real-world DevOps scenarios
+- Problem solving in real world DevOps scenarios
 
 ## Skills Demonstrated
 - DevOps fundamentals
@@ -21,6 +21,6 @@ The simulation provided practical exposure to DevOps concepts and industry workf
 - Documentation
 
 ## About
-This virtual experience helped me understand how DevOps engineers collaborate, automate workflows, and maintain reliable systems in a professional environment.
+This virtual experience helped me understand how DevOps engineers collaborate, automate workflows, and maintain reliable systems in a professional environment
 
 *Completed through Forage's virtual job simulation platform.*
