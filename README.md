@@ -12,8 +12,8 @@ The simulation provided practical exposure to DevOps concepts and industry workf
 - Problem-solving in real-world DevOps scenarios
 
 ## Skills Demonstrated
-- DevOps Fundamentals
-- Cloud Computing
+- DevOps fundamentals
+- Cloud computing
 - CI/CD
 - Docker
 - Infrastructure Automation
