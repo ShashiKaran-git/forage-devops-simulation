@@ -19,3 +19,8 @@ The simulation provided practical exposure to DevOps concepts and industry workf
 - Infrastructure Automation
 - Troubleshooting
 - Documentation
+
+## About
+This virtual experience helped me understand how DevOps engineers collaborate, automate workflows, and maintain reliable systems in a professional environment.
+
+*Completed through Forage's virtual job simulation platform.*
